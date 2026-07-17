@@ -1,0 +1,24 @@
+{% extends 'notes/base.html' %}
+
+{% block title %}All Notes{% endblock %}
+
+{% block content %}
+    {% if notes %}
+        <div class="note-grid">
+            {% for note in notes %}
+                <a class="note-card colour-{{ note.colour }}" href="{% url 'note_detail' note.pk %}">
+                    <div>
+                        <h3>{{ note.title }}</h3>
+                        <p>{{ note.content|truncatewords:15 }}</p>
+                    </div>
+                    <time>Updated {{ note.updated_at|date:"d M Y, H:i" }}</time>
+                </a>
+            {% endfor %}
+        </div>
+    {% else %}
+        <div class="empty-state">
+            <p>No sticky notes yet. Create your first one!</p>
+            <a class="btn" href="{% url 'note_create' %}">+ New Note</a>
+        </div>
+    {% endif %}
+{% endblock %}

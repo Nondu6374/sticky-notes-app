@@ -1,0 +1,16 @@
+{% extends 'notes/base.html' %}
+
+{% block title %}{{ note.title }}{% endblock %}
+
+{% block content %}
+    <a class="back-link" href="{% url 'note_list' %}">&larr; Back to all notes</a>
+    <div class="note-detail colour-{{ note.colour }}">
+        <h2>{{ note.title }}</h2>
+        <p>{{ note.content|linebreaks }}</p>
+        <time>Created {{ note.created_at|date:"d M Y, H:i" }} &middot; Updated {{ note.updated_at|date:"d M Y, H:i" }}</time>
+        <div class="actions">
+            <a class="btn" href="{% url 'note_update' note.pk %}">Edit</a>
+            <a class="btn btn-danger" href="{% url 'note_delete' note.pk %}">Delete</a>
+        </div>
+    </div>
+{% endblock %}
