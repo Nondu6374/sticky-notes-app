@@ -29,33 +29,39 @@ stickynotes_project/
 
 ## Setup
 
-1. Create and activate a virtual environment:
+1. Clone the repository and move into the project folder:
+   ```
+   git clone https://github.com/YOUR-USERNAME/sticknotes_project.git
+   cd sticknotes_project/stickynotes_project
+   ```
+
+2. Create and activate a virtual environment:
    ```
    python -m venv venv
    source venv/bin/activate   # on Windows: venv\Scripts\activate
    ```
 
-2. Install dependencies:
+3. Install dependencies:
    ```
    pip install -r requirements.txt
    ```
 
-3. Run migrations:
+4. Run migrations:
    ```
    python manage.py migrate
    ```
 
-4. (Optional) Create a superuser to use the Django admin:
+5. (Optional) Create a superuser to use the Django admin:
    ```
    python manage.py createsuperuser
    ```
 
-5. Run the development server:
+6. Run the development server:
    ```
    python manage.py runserver
    ```
 
-6. Visit `http://127.0.0.1:8000/` in your browser.
+7. Visit `http://127.0.0.1:8000/` in your browser.
 
 ## Running the tests
 

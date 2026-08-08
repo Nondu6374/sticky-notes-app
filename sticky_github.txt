@@ -1,4 +1,3 @@
 Sticky Notes Application - GitHub Repository
 
-Replace this line with the link to your public GitHub repository, e.g.:
-https://github.com/YOUR-USERNAME/sticky-notes-app
+https://github.com/Nondu6374/sticknotes_project

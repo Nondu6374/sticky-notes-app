@@ -3,7 +3,6 @@
 {% block title %}{{ title }}{% endblock %}
 
 {% block content %}
-    <a class="back-link" href="{% url 'note_list' %}">&larr; Back to all notes</a>
     <h2>{{ title }}</h2>
     <form method="post" novalidate>
         {% csrf_token %}
